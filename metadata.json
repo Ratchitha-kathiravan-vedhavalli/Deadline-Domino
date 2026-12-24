@@ -1,0 +1,6 @@
+{
+  "name": "Deadline Domino",
+  "description": "A dark-first student workload planner with an interactive weekly timeline and Domino Effect what-if simulator.",
+  "requestFramePermissions": [],
+  "majorCapabilities": ["MAJOR_CAPABILITY_SERVER_SIDE_GEMINI_API"]
+}
